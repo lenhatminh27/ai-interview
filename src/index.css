@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+.ant-steps-item-title {
+    color: #fff !important;
+}
+
+.ant-steps-item-icon {
+    color: #fff !important;
+    border-color: #fff !important;
+}
+
+.ant-steps-item-finish .ant-steps-item-icon {
+    background: #3ea6c1 !important;
+    border-color: #3ea6c1 !important;
+}
+
